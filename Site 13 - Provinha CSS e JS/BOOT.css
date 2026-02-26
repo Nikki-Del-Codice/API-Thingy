@@ -1,0 +1,337 @@
+:root{
+    --textColor: white;
+    --primaryC: #f68084;
+    --secondaryC: #a6c0fe;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+
+header{
+        padding: 15px;
+        background-color: var(--primaryC);
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 999;
+    }
+    
+    header div{
+        text-align: center;
+
+    }
+
+    header div a{
+        color: var(--textColor);
+        display: inline-block;
+        font-size: 18px;
+        line-height: 28px;
+        margin: 0 16px;
+        text-decoration: none;
+        transition: 500ms;
+    }
+
+    header div a:hover{
+        transform: scale(1.2);
+        transition: all 500ms;
+
+    }
+
+
+
+body{
+    font-family: "Funnel Sans", sans-serif;
+    background-image: linear-gradient(120deg, #a6c0fe 0%, #f68084 100%);
+    color: var(--textColor);
+    text-align: center;
+}
+
+h1{
+    margin-bottom: 15px;
+}
+
+
+/*********************************************container generico**/
+
+#carrousel{
+    margin: auto;
+    height: 80%;
+    max-width: 900px;
+    display: block;
+
+}
+
+#carrousel img{
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+
+#container{
+    margin: auto;
+    max-width: 900px;
+    padding: 20px;
+    text-align: left;
+    
+}
+
+/*********************************************Home**************************/
+#index-pag{
+    padding-top: 0px;
+}
+
+#index-pag img{
+    max-height: 60%;
+}
+
+
+
+
+/*********************************************Content/Buscador***************************/
+
+
+
+
+
+#resultado{
+    margin-top: 10px;
+    display: none;
+    border-radius: 20px;
+            border: 3px solid var(--textColor);
+
+    padding: 40px;
+    box-shadow: #ad555896 0px 5px 5px;
+    background-color: var(--secondaryC);
+}
+
+#content-pag input{
+    display: inline-block;
+    padding: 10px;
+    border-radius: 100px;
+    border: none;
+    width: 250px;
+    transition: all 500ms;
+    margin:5px;
+    outline-color: var(--textColor);
+}
+
+#content-pag input:focus{
+    outline-color: var(--primaryC);
+    outline-width: 3px;
+    transition: all 500ms;
+}
+
+#content-pag input::placeholder{
+    color: #ad5558;
+    opacity: 80%;
+    text-align: center;
+}
+
+#content-pag button{
+    display: inline-block;
+    padding: 10px;
+    border-radius: 100px;
+    border: 3px solid #f68084;
+    font-weight: bolder;
+    transition: all 500ms;
+}
+
+#content-pag button:hover{
+    transform: scale(1.2);
+    background-color: #f68084;
+    color: var(--textColor);
+    transition: all 500ms;
+}
+
+
+/*------CARDS------*/
+
+
+    /***********These two media rules make the card rows responsive*/
+    /*The cards are expected to be about 250px width each*/
+
+
+
+    @media (min-width: 560px) {
+        #cards {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        #card_info p{
+            font-size: 17px;
+        }
+    }
+
+    @media (min-width: 820px) {
+        #cards {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        #card_info p{
+            font-size: 15px;
+        }
+    }
+
+    /******************************************************************/
+
+
+    #cards{
+        color: var(--textColor);
+        max-width: 900px;
+        margin: 0 auto;
+        display: grid;
+        /*grid-template-columns: 1fr 1fr 1fr;*/
+        gap: 20px;
+        padding: 20px;
+    }
+
+    #card{
+        margin: auto;
+        border-radius: 10px;
+        border: 3px solid var(--textColor);
+        text-align: center;
+        max-width: 100% ;
+        /*max-width: 250px;*/
+        background-color: var(--secondaryC);
+        transition: all 500ms;
+    }
+
+    #card:hover{
+
+        transform: scale(1.05);
+        transition: all 500ms;
+    }
+
+
+
+
+    #card_img_container img{
+        padding: 20px;
+        object-fit: contain;
+        max-width: 80%;
+    }
+
+
+
+    #card_content{
+        padding: 10px;
+        font-size: 20px;
+        font-weight: bolder;
+        height: 50px;
+        margin-bottom: 20px;
+        
+    }
+
+    #card_info{
+        font-size: 23px;
+        margin: auto;
+        opacity: 85%;
+        min-height: 100px;
+    }
+
+    #card_info p{
+        margin: auto;
+        max-width: 90%;
+        padding-bottom: 10px;
+    }
+
+    #card_price{
+        border-radius: 0px 0px 7px 7px;
+        background-color: var(--primaryC);
+        padding: 6px 20px;
+        font-weight: bolder;
+    }
+
+
+    /*--------CONTATO FORMS--------*/
+
+    #contato_main{
+        padding: 20px;
+        text-align: center;
+    }
+
+    #contato_in{
+        max-width: 650px;
+        margin:auto;
+        margin-bottom: 50px;
+        border-radius: 10px;
+        border: 3px solid var(--textColor);
+        background: var(--secondaryC);
+        
+    }
+
+    #contato_in form{
+        
+        font-size: 20px;
+        text-align: left;
+        padding: 20px;
+        
+        
+        
+    }
+
+    #form_texts input{
+        font-size: 18px;
+        font-weight: bold;
+        padding: 17px;
+        margin: 7px auto;
+        border-radius: 100px;
+        background-color: var(--textColor);
+        height: 20px;
+        width: 100%
+    }
+
+    #form_texts input:focus{
+        outline-color: var(--primaryC);
+    }
+
+    #form_texts input::placeholder{
+        color: var(--primaryC);
+        opacity: 50%;
+    }
+
+    #form_buttons{
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    #form_buttons input{
+        font-size: 18px;
+        font-weight: bold;
+        margin-left: 25px;
+        padding: 5px;
+        border-radius: 10px;
+        height: 50px;
+        width: 20%;
+        background-color: var(--primaryC);
+        color: var(--textColor);
+        transition: 500ms;
+        cursor: pointer;
+    }
+
+
+    #form_buttons input:hover{
+        transform: scale(1.1);
+        transition: all 500ms;
+    }
+
+    #contato_in form textarea{
+        font-size: 18px;
+        font-weight: bold;
+        padding: 10px;
+        border-radius: 10px;
+        background-color: var(--textColor);
+        height: 400px;
+        width: 100%;
+    }
+
+    #contato_in form textarea:focus{
+        outline-color: var(--primaryC);
+    }
+
+    #contato_in form textarea::placeholder{
+        color: var(--primaryC);
+        opacity: 50%;
+    }

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">    
+    <link rel="stylesheet" href="BOOT.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Monsieur+La+Doulaise&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+    <title>Document</title>
+</head>
+<body>
+
+    <header>
+        <div>
+            <a href="#index-pag">Home</a>
+            <a href="#content-pag">Content</a>
+            <a href="#contact-pag">Contact</a>
+        </div>
+    </header>
+
+
+    
+
+
+    <section id="index-pag">
+        
+        <div id="carrousel">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="img/neon strings.PNG" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/eletric neon.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/sic artistry.jpg" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+            </div>
+        </div>
+
+        <div id="container">
+            <h1>Musician's Refuge</h1>
+            <p>Musician’s Refuge is a hub for alternative artists to share and discover unique music. It also features Lyric Catcher, a tool for quickly finding and exploring song lyrics.</p>
+
+            <div id="cards">
+                <div id="card">
+                    <div id="card_img_container">
+                        
+                        
+                    
+                    </div>
+                    <div id="card_content">
+                        <p>Join our community!</p>
+                    </div>
+                    <div id="card_info">
+                        <p>The Refuge has gathered a great community with artists and fans all over the world!</p>
+                    </div>
+                </div>
+
+
+                <div id="card">
+                    <div id="card_img_container">
+                        
+                        
+                    
+                    </div>
+                    <div id="card_content">
+                        <p>Another card!</p>
+                    </div>
+                    <div id="card_info">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    </div>
+                </div>
+
+                <div id="card">
+                    <div id="card_img_container">
+                        
+                        
+                    
+                    </div>
+                    <div id="card_content">
+                        <p>Yet another card!</p>
+                    </div>
+                    <div id="card_info">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+        <section id="content-pag">
+        
+        <div id="container">
+            <h1>Lyric Catcher</h1>
+            <p>Lyric Catcher is a built-in tool that helps you quickly find and explore song lyrics. Just type the name of the artist and the song and the computer does the rest of the work!</p>
+
+            <input type="text" id="artista" placeholder="Artist">
+            <input type="text" id="musica" placeholder="Song">
+
+            <button onclick="buscarLetra()">Catch!</button>
+
+            <div id="resultado"></div>
+
+        </div>
+
+    </section>
+
+
+    <section id="contact-pag">
+        <div id="container">
+            <h1>Get in touch with us!</h1>
+
+        </div>
+
+
+        <div id="contato_in">
+                            <form id="formy">
+                                <div id="form_texts">
+                                    
+                                    <label>Name</label><br>
+                                    <input 
+                                        required
+                                        id="nome"
+                                        minlength="3"
+                                        type="text" 
+                                        placeholder="John Example"
+                                    ><br>
+                                    <label>E-mail</label><br>
+                                    <input 
+                                        required
+                                        id="email"
+                                        type="email"
+                                        placeholder="email@example.com"
+                                    ><br>
+                                    <label>CEP</label><br>
+                                    <input 
+                                        id="cep"
+                                        required
+                                        type="text"
+                                        maxlength="8"
+                                        placeholder="28620000"
+                                    ><br>
+                                    <label>City</label><br>
+                                    <input 
+                                        
+                                        id="pais"
+                                        type="text"
+                                        maxlength="8"
+                                        placeholder="Enter CEP"
+                                    ><br>
+                                    <label>State</label><br>
+                                    <input 
+                                        id="estado"
+                                        
+                                        type="text"
+                                        maxlength="8"
+                                        placeholder="Enter CEP"
+                                    ><br>
+                                </div>
+                                <br>
+                                
+                                <label>Comment</label><br>
+                                <textarea 
+                                placeholder="Max 800 Characters"
+                                maxlength="800"></textarea>
+                                <br>
+                                
+                                <div id="form_checkbox">
+                                    <input 
+                                    type="checkbox" 
+                                    required
+                                    name="comentario"
+                                    > I agree to the the user agreement.
+                                </div>
+
+                                <br>
+                                <div id="form_buttons">
+
+                                    <input type="submit" value="Send">
+                                    <input type="reset" value="Clear">
+
+                                </div>
+                                
+                            </form>
+                        </div>
+
+
+
+    </section>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
